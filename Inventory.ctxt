@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Inventory
+comment1.params=maxWeight
+comment1.target=Inventory(int)
+comment10.params=itemName
+comment10.target=boolean\ checkItem(java.lang.String)
+comment2.params=item
+comment2.target=void\ addItem(Item)
+comment3.params=item
+comment3.target=void\ removeItem(Item)
+comment4.params=
+comment4.target=boolean\ isFull()
+comment5.params=
+comment5.target=void\ showInventory()
+comment6.params=newMaxWeight
+comment6.target=void\ setMaxWeight(int)
+comment7.params=item
+comment7.target=boolean\ canAddItem(Item)
+comment8.params=itemName
+comment8.target=Item\ hasItem(java.lang.String)
+comment9.params=itemToCheck
+comment9.target=boolean\ checkItem_byItem(Item)
+numComments=11

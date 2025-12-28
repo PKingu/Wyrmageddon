@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Trader
+comment0.text=\n\ \nThis\ class\ is\ part\ of\ the\ "Wyrmageddon"\ application.\ \n\ "Wyrmageddon"\ is\ a\ very\ simple,\ text\ based\ adventure\ game.\ \ \n\ \n\ \n\ The\ trader\ class\ is\ for\ NPCs\ which\ will\ offer\ you\ a\ good\ or\ some\ form\ of\ reward\ for\ an\ exchange\ of\ items.\n\ \n\ \n
+comment1.params=name\ description\ dialogue\ itemNeeded\ itemGiven\ endsGame
+comment1.target=Trader(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ Item,\ boolean)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=
+comment3.target=java.lang.String\ getDescription()
+comment4.params=inventory\ itemName\ itemToGive
+comment4.target=java.lang.String\ interactWithItem(Inventory,\ java.lang.String,\ Item)
+comment5.params=
+comment5.target=java.lang.String\ getDialogue()
+comment6.params=
+comment6.target=boolean\ isGameEnding()
+numComments=7
